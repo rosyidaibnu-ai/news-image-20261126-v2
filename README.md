@@ -1,8 +1,8 @@
 # The World in One Day — 26 November 2026
 
 [![make.fun](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
-[![rank](https://make.fun/badge/news-image-20261126/rosyidaibnu-ai/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126)
-[![reward](https://make.fun/badge/news-image-20261126/rosyidaibnu-ai/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/rosyidaibnu-ai/news-image-20261126-v2/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/rosyidaibnu-ai/news-image-20261126-v2/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
 Entry for the make.fun bounty
 [news-image-20261126](https://make.fun/bounty/news-image-20261126)
